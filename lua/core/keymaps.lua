@@ -6,13 +6,37 @@
 
 local map = vim.keymap.set
 
--- Insert mode
 map("i", "jk", "<ESC>", { desc = "Easy escape" })
 
--- Normal mode
 map("n", "<Esc>", "<Cmd>nohlsearch<CR>", { desc = "Clear search highlight" })
 map("n", "<leader>e", "<Cmd>Explore<CR>", { desc = "Open file explorer" })
 
+-- Diagnostic Mappings
+map("n", "]d", function()
+  vim.diagnostic.jump({ count = vim.v.count1 })
+end, { desc = "Next diagnostic" })
+map("n", "[d", function()
+  vim.diagnostic.jump({ count = -vim.v.count1 })
+end, { desc = "Previous diagnostic" })
+
+-- LSP Mappings (only set in buffers with a language server attached)
+vim.api.nvim_create_autocmd("LspAttach", {
+  group = vim.api.nvim_create_augroup("griffinvim-lsp-keymaps", { clear = true }),
+  desc = "Set LSP keymaps",
+  callback = function(event)
+    local function lsp_map(mode, lhs, rhs, desc)
+      map(mode, lhs, rhs, { buffer = event.buf, desc = desc })
+    end
+
+    lsp_map("n", "K", vim.lsp.buf.hover, "Show documentation")
+    lsp_map("n", "gd", vim.lsp.buf.definition, "Go to definition")
+    lsp_map("n", "grn", vim.lsp.buf.rename, "Rename symbol")
+    lsp_map("n", "grr", vim.lsp.buf.references, "List references")
+    lsp_map({ "n", "x" }, "gra", vim.lsp.buf.code_action, "Code actions")
+  end,
+})
+
+-- Window Navigation
 map('n', '<C-h>', '<C-w><C-h>', { desc = 'Move focus to the left window' })
 map('n', '<C-l>', '<C-w><C-l>', { desc = 'Move focus to the right window' })
 map('n', '<C-j>', '<C-w><C-j>', { desc = 'Move focus to the lower window' })
