@@ -12,6 +12,10 @@ vim.o.showmode = false
 -- Sync clipboard between OS and Neovim (scheduled to avoid increasing startup time)
 vim.schedule(function() vim.o.clipboard = 'unnamedplus' end)
 
+vim.o.expandtab = true
+vim.o.tabstop = 4
+vim.o.shiftwidth = 0
+
 vim.o.breakindent = true
 vim.o.undofile = true
 
