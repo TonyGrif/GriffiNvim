@@ -87,6 +87,9 @@ return {
   opts = {
     env = { CLAUDE_CODE_NO_FLICKER = "1" }, -- use fullscreen mode, so Claude handles scrolling and `<C-o>` opens a pager
     track_selection = false, -- only share files and selections when asked to
-    terminal = { provider = "native" }, -- Neovim's own terminal, so no extra plugin is needed
+    terminal = {
+      provider = "native", -- Neovim's own terminal, so no extra plugin is needed
+      split_width_percentage = 0.4,
+    },
   },
 }
