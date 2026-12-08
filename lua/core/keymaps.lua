@@ -41,3 +41,9 @@ map('n', '<C-h>', '<C-w><C-h>', { desc = 'Move focus to the left window' })
 map('n', '<C-l>', '<C-w><C-l>', { desc = 'Move focus to the right window' })
 map('n', '<C-j>', '<C-w><C-j>', { desc = 'Move focus to the lower window' })
 map('n', '<C-k>', '<C-w><C-k>', { desc = 'Move focus to the upper window' })
+
+-- Window Resizing
+map("n", "<C-Up>", "<Cmd>resize +2<CR>", { desc = "Make window taller" })
+map("n", "<C-Down>", "<Cmd>resize -2<CR>", { desc = "Make window shorter" })
+map("n", "<C-Right>", "<Cmd>vertical resize +5<CR>", { desc = "Make window wider" })
+map("n", "<C-Left>", "<Cmd>vertical resize -5<CR>", { desc = "Make window narrower" })
