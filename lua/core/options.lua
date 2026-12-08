@@ -9,6 +9,9 @@ vim.o.relativenumber = true
 vim.o.mouse = 'a'
 vim.o.showmode = false
 
+-- Keep the tab bar hidden: when it comes and goes (as with Neogit's tab), it garbles Claude's split
+vim.o.showtabline = 0
+
 -- Sync clipboard between OS and Neovim (scheduled to avoid increasing startup time)
 vim.schedule(function() vim.o.clipboard = 'unnamedplus' end)
 
