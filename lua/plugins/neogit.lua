@@ -23,5 +23,14 @@ return {
     { "<leader>gg", "<Cmd>Neogit<CR>", desc = "Open Neogit" },
     { "<leader>gG", "<Cmd>Neogit kind=floating<CR>", desc = "Open Neogit (floating)" },
   },
-  opts = {},
+  opts = {
+    mappings = {
+      status = {
+        -- Show the current branch's history, like pressing `l` twice
+        ["H"] = function()
+          require("neogit").action("log", "log_current", { "--graph", "--decorate", "--max-count=256" })()
+        end,
+      },
+    },
+  },
 }
