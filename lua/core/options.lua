@@ -39,3 +39,9 @@ vim.o.inccommand = 'split'
 vim.o.cursorline = true
 vim.o.scrolloff = 10
 vim.o.confirm = true
+
+-- Open files unfolded; treesitter supplies the fold ranges (see plugins/treesitter.lua)
+vim.o.foldlevelstart = 99
+
+-- Treat every .tex file as LaTeX (not plaintex) so the latex treesitter parser applies
+vim.g.tex_flavor = "latex"
