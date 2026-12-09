@@ -1,5 +1,6 @@
 {
   "alpha-nvim": { "branch": "main", "commit": "ca9234193c87a12e2482649d3f08f2447f76ef08" },
+  "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
   "claudecode.nvim": { "branch": "main", "commit": "b9a7edf6056c0e8995c75634f588413b3b83ac01" },
   "codediff.nvim": { "branch": "main", "commit": "5e9cbc13c5b542813a43217cb2d8d4cd30854899" },
   "gitsigns.nvim": { "branch": "main", "commit": "43522561d6c6db677c3fc45c875c9680247eee61" },
