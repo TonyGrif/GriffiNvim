@@ -18,6 +18,9 @@ return {
     { "<leader>fg", "<Cmd>Telescope live_grep<CR>", desc = "Find text (grep)" },
     { "<leader>fb", "<Cmd>Telescope buffers<CR>", desc = "Find open buffers" },
     { "<leader>fh", "<Cmd>Telescope help_tags<CR>", desc = "Find help" },
+    { "<leader>fd", "<Cmd>Telescope diagnostics bufnr=0<CR>", desc = "Find diagnostics (buffer)" },
+    { "<leader>fD", "<Cmd>Telescope diagnostics<CR>", desc = "Find diagnostics (workspace)" },
+    { "<leader>fe", "<Cmd>Telescope diagnostics severity=error<CR>", desc = "Find errors (workspace)" },
   },
   opts = {},
 }
