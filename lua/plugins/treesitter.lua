@@ -1,5 +1,5 @@
 --[[
--- Treesitter highlighting, indentation, and folds
+-- Treesitter highlighting and folds
 --
 -- nvim-treesitter, its parsers, and queries are installed by Nix
 -- via home-manager. Add languages to `withPlugins`
@@ -21,13 +21,12 @@ return {
   config = function()
     vim.api.nvim_create_autocmd("FileType", {
       group = vim.api.nvim_create_augroup("griffinvim-treesitter", { clear = true }),
-      desc = "Enable treesitter highlighting, indent and folds when a parser exists",
+      desc = "Enable treesitter highlighting and folds when a parser exists",
       callback = function(args)
         -- start() errors if there is no parser for this filetype, so skip quietly
         if not pcall(vim.treesitter.start, args.buf) then
           return
         end
-        vim.bo[args.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
         vim.wo.foldmethod = "expr"
         vim.wo.foldexpr = "v:lua.vim.treesitter.foldexpr()"
       end,

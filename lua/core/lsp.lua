@@ -8,7 +8,10 @@
 vim.diagnostic.config({ virtual_text = true })
 
 vim.lsp.enable({
+  "harper_ls",
   "lua_ls",
+  "markdown_oxide",
+  "marksman",
   "nixd",
   "ruff",
   "ty",
