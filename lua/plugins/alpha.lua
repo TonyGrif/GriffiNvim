@@ -53,7 +53,7 @@ return {
       button("f", "\u{f002}  Find file", "<Cmd>Telescope find_files<CR>"),
       button("r", "\u{f1da}  Recent files", "<Cmd>Telescope oldfiles<CR>"),
       button("/", "\u{f121}  Find text", "<Cmd>Telescope live_grep<CR>"),
-      button("e", "\u{f07b}  File explorer", "<Cmd>Explore<CR>"),
+      button("e", "\u{f07b}  File explorer", "<Cmd>Oil<CR>"),
       button("g", "\u{f1d3}  Neogit", "<Cmd>Neogit<CR>"),
       button("c", "\u{f0e6}  Claude", "<Cmd>ClaudeCode<CR>"),
       button("C", "\u{f0e6}  Resume a Claude session", "<Cmd>ClaudeCode --resume<CR>"),

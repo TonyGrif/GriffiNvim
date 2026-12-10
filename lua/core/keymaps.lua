@@ -9,7 +9,6 @@ local map = vim.keymap.set
 map("i", "jk", "<ESC>", { desc = "Easy escape" })
 
 map("n", "<Esc>", "<Cmd>nohlsearch<CR>", { desc = "Clear search highlight" })
-map("n", "<leader>e", "<Cmd>Explore<CR>", { desc = "Open file explorer" })
 
 -- Diagnostic Mappings
 map("n", "]d", function()
