@@ -30,9 +30,9 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
     lsp_map("n", "K", vim.lsp.buf.hover, "Show documentation")
     lsp_map("n", "gd", vim.lsp.buf.definition, "Go to definition")
-    lsp_map("n", "grn", vim.lsp.buf.rename, "Rename symbol")
-    lsp_map("n", "grr", vim.lsp.buf.references, "List references")
-    lsp_map({ "n", "x" }, "gra", vim.lsp.buf.code_action, "Code actions")
+    lsp_map("n", "gn", vim.lsp.buf.rename, "Rename symbol")
+    lsp_map("n", "gr", vim.lsp.buf.references, "List references")
+    lsp_map({ "n", "x" }, "ga", vim.lsp.buf.code_action, "Code actions")
   end,
 })
 
