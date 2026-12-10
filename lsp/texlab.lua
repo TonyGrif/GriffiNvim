@@ -1,0 +1,25 @@
+--[[
+-- LaTeX language server: completion, references, building, and linting
+--
+-- Builds with latexmk and lints with chktex.
+-- See https://github.com/latex-lsp/texlab/wiki/Configuration
+--]]
+
+return {
+  cmd = { "texlab" },
+  filetypes = { "tex", "plaintex", "bib" },
+  root_markers = { ".latexmkrc", "latexmkrc", ".texlabroot", "texlabroot", "Tectonic.toml", ".git" },
+  settings = {
+    texlab = {
+      build = {
+        executable = "latexmk",
+        args = { "-pdf", "-interaction=nonstopmode", "-synctex=1", "%f" },
+        onSave = false,
+      },
+      chktex = {
+        onOpenAndSave = true,
+        onEdit = false,
+      },
+    },
+  },
+}

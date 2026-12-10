@@ -9,10 +9,12 @@ vim.diagnostic.config({ virtual_text = true })
 
 vim.lsp.enable({
   "harper_ls",
+  "ltex_plus",
   "lua_ls",
   "markdown_oxide",
   "marksman",
   "nixd",
   "ruff",
+  "texlab",
   "ty",
 })
