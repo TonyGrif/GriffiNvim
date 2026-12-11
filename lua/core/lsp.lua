@@ -16,5 +16,6 @@ vim.lsp.enable({
   "nixd",
   "ruff",
   "texlab",
+  "tinymist",
   "ty",
 })
