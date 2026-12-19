@@ -16,6 +16,7 @@ require("core.options")
 require("core.keymaps")
 require("core.autocmds")
 require("core.lsp")
+require("core.lazydocker")
 
 -- Bootstrap lazy.nvim
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
