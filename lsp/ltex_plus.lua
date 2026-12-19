@@ -8,7 +8,7 @@
 
 return {
   cmd = { "ltex-ls-plus" },
-  filetypes = { "tex", "plaintex", "bib", "typst" },
+  filetypes = { "tex", "plaintex", "bib" },
   root_markers = { ".git" },
   settings = {
     ltex = {

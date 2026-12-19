@@ -7,7 +7,7 @@
 
 return {
   cmd = { "harper-ls", "--stdio" },
-  filetypes = { "markdown" },
+  filetypes = { "markdown", "typst" },
   root_markers = { ".harper-dictionary.txt", ".git" },
   settings = {
     ["harper-ls"] = {
