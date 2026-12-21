@@ -7,7 +7,7 @@
 local map = vim.keymap.set
 
 map("i", "jk", "<ESC>", { desc = "Easy escape" })
-
+map("n", "<leader>s", ":w<CR>", { desc = "Easy save" })
 map("n", "<Esc>", "<Cmd>nohlsearch<CR>", { desc = "Clear search highlight" })
 
 -- Diagnostic Mappings
